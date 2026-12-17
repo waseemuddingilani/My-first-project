@@ -1,0 +1,133 @@
+ROUTE 15 - Code 0 shops (41) - Oct 17 / Nov 17
+
+=== Shah Town (14) ===
+
+amir 03037398300 ah mini mart
+Shah Town
+
+rameez 03278705430 awan super store
+Shah Town
+
+abdul qadeer 03027480350 Bismillah Karyana and gs
+Shah Town
+
+Qadeer 03006860095 Golden Bakers
+Shah Town
+
+nazeer 300867951 golden bakers
+Shah Town
+
+Hanan 03087209178 Hanan foods
+Shah Town
+
+haroon 03038004901 hashmi Karyana Store
+Shah Town
+
+shaoib 03047316732 Hussain super store
+Shah Town
+
+shahzad 03069695764 iqbal Karyana Store
+Shah Town
+
+Fadi Khan 309514757 Khan Karyana Store
+Shah Town
+
+abdullah 03099613043 Mahar Karyana Store
+Shah Town
+
+nadeem 03096300032 mushkbar bachat mart
+Shah Town
+
+sajid 03058883103 Taheem brothers Karyana Store
+Shah Town
+
+Yousaf 03067445831 Yousaf medical store
+Shah Town
+
+=== Peeran Ghaib Road (13) ===
+
+Hussain 03027321201 Al furqan super store
+Peeranghaib Road
+
+afzal 03007733300 al hussain bakers and dc
+Peeranghaib Road
+
+zubair 03427091965 anwar ul aziz super store
+Peeranghaib Road
+
+Jamshid 03084642184 Bhutta Karyana Store
+Peeranghaib Road
+
+Ahmad 03161624871 Care plus Pharmacy
+Peeranghaib Road
+
+shahid 03007347503 haider bakers
+Peeranghaib Road
+
+ijaz 03067360334 ijaz Karyana Store
+Peeranghaib Road
+
+akram 03073187173 M Khan ks
+Peeranghaib Road
+
+akram 03077318773 M khan ks
+Peeranghaib Road
+
+idrees 03047701073 madni Karyana Store
+Peeranghaib Road
+
+sohail 03027661804 Multan misala house
+Peeranghaib Road
+
+sohail 03027461804 Multan misala house
+Peeranghaib Road
+
+abdul majid 03393100666 Niazi Medics
+Peeranghaib Road
+
+=== Chowk Qazafi (9) ===
+
+ishaq 03156524396 786 Karyana Store
+chowk Qazafi
+
+Abdur Rehman 03088280404 Abdur rehman Karyana Store
+Chowk Qazafi
+
+ahamd 03025260805 Ali General Store and gift center
+Chowk Qazafi
+
+arslan 03068691829 arslan paracha Karyana Store
+chowk Qazafi
+
+faysal 03017575385 faysal Karyana Store
+chowk Qazafi
+
+imran 03008638896 Imran Karyana Store
+Chowk Qazafi
+
+naveed nadeem 03003300021 Pakistan General Store
+chowk Qazafi
+
+shahid 03048280404 rohi Karyana Store
+chowk Qazafi
+
+usama 03274175922 usama Karyana Store
+Chowk Qazafi
+
+=== Z Town (5) ===
+
+ghulfam 03045360026 ghulfam surf store
+Z town
+
+Mohsin 03025430112 hasnat traders
+Z town
+
+fadi khan 03091514757 khan ks
+Z town
+
+wakeel 03022929476 Mushkbar super store
+Z town
+
+sajid 03055320301 Taheem brothers Karyana Store
+Z town
+
